@@ -72,8 +72,8 @@ github.com/palantir/distgo/pkg/git v1.1.0 h1:8ThEUZxMeUbRHdXuKco4ytBh74V7rtE+yfw
 github.com/palantir/distgo/pkg/git v1.1.0/go.mod h1:QhKxNr5yr4nlhdpzkXcnNecYOY782BXzS1pRxDucKYA=
 github.com/palantir/godel/pkg/products/v2 v2.0.0 h1:E3DuAEA1yotLLDQt7vIrYRapRwXRyW6u8Yuq2p/qyLs=
 github.com/palantir/godel/pkg/products/v2 v2.0.0/go.mod h1:SaLUycZLVP5qV6mL9MWG3jkX4dS23lJnzpubTGAV4FU=
-github.com/palantir/godel/v2 v2.209.0 h1:SXxdnjYYoyjqUokRw/QOVT1OvM5FWkz7qEQZkGL2J1U=
-github.com/palantir/godel/v2 v2.209.0/go.mod h1:2NPzUyIbKNttieTivMQsFt6Yw2IVb6amk1dGhsw15VY=
+github.com/palantir/godel/v2 v2.210.0 h1:zMP5kkJUUhyV8EK+iZ7IKFdRZ55NElWq3hR9NC5U4zY=
+github.com/palantir/godel/v2 v2.210.0/go.mod h1:Ke8npgGp6+7F8YqibyV2z1rxpdaOiQFV2ZqUywMI4RY=
 github.com/palantir/pkg v1.5.0 h1:kYtiDyUTo+ASbaKJdQuWN5jwBa9Ugqy+zKLpFzLnIn8=
 github.com/palantir/pkg v1.5.0/go.mod h1:Uh49K41jSCVXcWhC/5ccr5PpWgcZXqF9L/aEvGZEKUE=
 github.com/palantir/pkg/cobracli v1.4.0 h1:pMSAaz3rzfkVuaGgOmrgqMkDefizoHdcXtzUroFf5u8=
