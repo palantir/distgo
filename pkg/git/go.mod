@@ -10,6 +10,7 @@ require (
 	github.com/palantir/pkg/gittest v1.3.0
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.0
+	golang.org/x/mod v0.43.0
 )
 
 require (
